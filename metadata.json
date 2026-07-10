@@ -1,0 +1,6 @@
+{
+  "name": "星槎もみじ中 学校祭オブジェ・プランナー",
+  "description": "星槎もみじ中学校の学校祭（もみじ祭）で制作するオブジェ・モニュメントのアイディアをブレインストーミングし、計画・投票・決定するためのプラットフォームです。AI（Gemini）によるアイディア生成や、自由な計画の追加・削除、投票、必要な資材・コストの見積もりが可能です。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

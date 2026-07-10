@@ -1,0 +1,26 @@
+{
+  "name": "星槎もみじ中 学校祭オブジェ・プランナー",
+  "short_name": "オブジェ・プランナー",
+  "description": "星槎もみじ中学校の学校祭で、最高のオブジェのアイディアを計画・決定するプラットフォーム",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbfbfb",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
